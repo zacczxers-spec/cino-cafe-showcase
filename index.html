@@ -177,12 +177,14 @@
     .quote p { margin: 0; color: var(--muted); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
 
     .visit { display: grid; grid-template-columns: 1fr 1fr; min-height: 440px; background: var(--cino-red); color: var(--cino-cream); }
-    .visit-photo { min-height: 440px; overflow: hidden; }
-    .visit-photo img { height: 100%; object-fit: cover; }
+    .visit-map { min-height: 440px; overflow: hidden; background: #e9dfd1; }
+    .visit-map iframe { display: block; width: 100%; height: 100%; min-height: 440px; border: 0; }
     .visit-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 70px clamp(36px, 8vw, 110px); }
     .visit .section-label { color: #e5bf89; }
     .visit h2 { margin-bottom: 18px; }
     .visit-copy > p { max-width: 340px; margin-bottom: 27px; color: rgba(255,250,240,.78); font-size: 13px; line-height: 1.8; }
+    .shop-address { margin: -10px 0 24px; color: rgba(255,250,240,.86); font-size: 12px; font-style: normal; line-height: 1.8; }
+    .shop-address strong { color: var(--cino-cream); }
     .visit .button { border-color: var(--cino-cream); background: var(--cino-cream); color: var(--cino-red); }
     .visit .button:hover { background: transparent; color: var(--cino-cream); }
     .hours { margin-top: 32px; padding-top: 19px; border-top: 1px solid rgba(255,255,255,.28); color: rgba(255,250,240,.82); font-size: 11px; line-height: 1.8; }
@@ -226,7 +228,8 @@
       .card { min-height: 340px; }
       .quote { padding: 84px 19px; }
       .visit { grid-template-columns: 1fr; }
-      .visit-photo { min-height: 290px; max-height: 350px; }
+      .visit-map { min-height: 290px; max-height: 350px; }
+      .visit-map iframe { height: 350px; min-height: 290px; }
       .visit-copy { padding: 54px 25px; }
       .footer-inner { align-items: flex-start; flex-direction: column; }
     }
@@ -337,14 +340,21 @@
     </section>
 
     <section class="visit" id="visit">
-      <div class="visit-photo">
-        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A welcoming cafe interior with warm light" loading="lazy">
+      <div class="visit-map">
+        <iframe
+          title="Map to CINO Cafe at 411 N.S. Amoranto Sr. St, Quezon City"
+          src="https://maps.google.com/maps?q=CINO%20Cafe%2C%20411%20N.S.%20Amoranto%20Sr.%20St%2C%20Santa%20Mesa%20Heights%2C%20Quezon%20City%2C%201114%20Metro%20Manila&amp;z=16&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
       </div>
       <div class="visit-copy" data-reveal>
         <span class="section-label">Your seat is waiting</span>
         <h2>See you<br>at CINO.</h2>
-        <p>Find us in Quezon City. Drop by for a cup, a bite, or a bit of both.</p>
-        <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=CINO+秦樂坊+Quezon+City" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+        <p>Visit us in Santa Mesa Heights, Quezon City. Drop by for a cup, a bite, or a bit of both.</p>
+        <address class="shop-address"><strong>CINO Cafe</strong><br>411 N.S. Amoranto Sr. St, Santa Mesa Heights<br>Quezon City, 1114 Metro Manila</address>
+        <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=14.6314254%2C120.9983055&amp;destination_place_id=ChIJR39kyYS3lzMRR2iNejKtnOo" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">↗</span></a>
         <div class="hours"><strong>Open daily from 7:00 AM</strong><br>Check our Facebook page for the latest updates.</div>
       </div>
     </section>
